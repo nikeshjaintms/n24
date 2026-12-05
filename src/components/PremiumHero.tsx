@@ -91,43 +91,39 @@ export function PremiumHero() {
               <div className="h-[2px] w-8 sm:w-12 bg-gradient-to-r from-[#16D9F5] to-transparent rounded-full hidden lg:block" />
               <div className="h-[2px] w-8 sm:w-12 bg-gradient-to-l from-[#16D9F5] to-transparent rounded-full lg:hidden" />
               <span className="text-[0.6rem] sm:text-[0.65rem] font-bold uppercase tracking-[0.2em] sm:tracking-[0.25em] text-[#16D9F5] drop-shadow-[0_0_8px_rgba(22,217,245,0.4)]">
-                Perth&apos;s Premier Digital Reformer &amp; Sauna Sanctuary
+                N24 Pilates Studio &middot; Applecross, Perth
               </span>
               <div className="h-[2px] w-8 sm:w-12 bg-gradient-to-r from-[#16D9F5] to-transparent rounded-full lg:hidden" />
             </div>
 
             {/* Headline */}
-            <h1 className="animate-in fade-in slide-in-from-bottom-10 duration-1000 fill-mode-both delay-150 font-display text-[2.8rem] xs:text-[3.5rem] sm:text-[5.5rem] md:text-[7rem] lg:text-[8.5rem] xl:text-[9.5rem] leading-[0.95] text-white tracking-tight mb-6 sm:mb-8 drop-shadow-[0_4px_16px_rgba(0,0,0,0.85)]">
+            <h1 className="animate-in fade-in slide-in-from-bottom-10 duration-1000 fill-mode-both delay-150 font-display text-[2.8rem] xs:text-[3.5rem] sm:text-[5.5rem] md:text-[7rem] lg:text-[8.5rem] xl:text-[9.5rem] leading-[0.95] text-white tracking-tight mb-4 sm:mb-6 drop-shadow-[0_4px_16px_rgba(0,0,0,0.85)]">
               Intelligent{" "}
-              <span className="italic relative inline-block">
-                <span className="absolute inset-0 bg-gradient-to-r from-[#16D9F5] to-[#7EE8FA] bg-clip-text text-transparent blur-[20px] opacity-40 animate-pulse-slow">
-                  Pilates.
-                </span>
-                <span className="relative text-transparent bg-clip-text bg-gradient-to-r from-[#16D9F5] via-[#7EE8FA] to-[#16D9F5] bg-[length:200%_auto] animate-shimmer">
-                  Pilates.
-                </span>
+              <span className="italic relative inline-block text-transparent bg-clip-text bg-gradient-to-r from-[#16D9F5] via-[#7EE8FA] to-[#16D9F5] bg-[length:200%_auto] animate-shimmer drop-shadow-[0_0_20px_rgba(22,217,245,0.35)]">
+                Pilates.
               </span>
               <br />
               Elevated{" "}
-              <span className="italic relative inline-block">
-                <span className="absolute inset-0 bg-gradient-to-r from-[#16D9F5] to-[#7EE8FA] bg-clip-text text-transparent blur-[20px] opacity-40 animate-pulse-slow delay-150">
-                  Movement.
-                </span>
-                <span
-                  className="relative text-transparent bg-clip-text bg-gradient-to-r from-[#16D9F5] via-[#7EE8FA] to-[#16D9F5] bg-[length:200%_auto] animate-shimmer"
-                  style={{ animationDelay: "1s" }}
-                >
-                  Movement.
-                </span>
+              <span
+                className="italic relative inline-block text-transparent bg-clip-text bg-gradient-to-r from-[#16D9F5] via-[#7EE8FA] to-[#16D9F5] bg-[length:200%_auto] animate-shimmer drop-shadow-[0_0_20px_rgba(22,217,245,0.35)]"
+                style={{ animationDelay: "1s" }}
+              >
+                Movement.
               </span>
             </h1>
 
+            {/* Subheadline */}
+            <p className="animate-in fade-in slide-in-from-bottom-10 duration-1000 fill-mode-both delay-200 font-display text-xl sm:text-2xl md:text-3xl text-[#7EE8FA] font-light tracking-wide mb-4 sm:mb-6 drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
+              Perth&apos;s Premier Digital Reformer &amp; Infrared Sauna Sanctuary
+            </p>
+
             {/* Paragraph */}
-            <p className="animate-in fade-in slide-in-from-bottom-10 duration-1000 fill-mode-both delay-300 text-[1.1rem] sm:text-[1.25rem] leading-relaxed text-white font-light max-w-xl mb-12 drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
-              Welcome to a new era of movement in Applecross. Experience Australia&apos;s most
-              advanced self-guided Digital Reformer Pilates studio and restorative Infrared Sauna
-              therapy. Enjoy 800+ on-demand masterclasses, complete privacy, and a schedule tailored
-              to your life—open 5:00 AM to 10:00 PM daily.
+            <p className="animate-in fade-in slide-in-from-bottom-10 duration-1000 fill-mode-both delay-300 text-[1.1rem] sm:text-[1.25rem] leading-relaxed text-white font-light max-w-2xl mb-12 drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
+              Experience Applecross&rsquo;s hybrid Reformer Pilates and private Infrared Sauna
+              studio. Start with a personalized 1-on-1 onboarding session and a custom 4-week
+              workout plan from 1,000+ on-demand programs&mdash;then train on your schedule from
+              5:00 AM to 10:00 PM daily, with anytime access to instructor support alongside
+              scheduled 4-week progress check-ins.
             </p>
 
             {/* CTA Buttons */}

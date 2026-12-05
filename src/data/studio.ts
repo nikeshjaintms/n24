@@ -111,7 +111,7 @@ export const pillars = [
   },
   {
     title: "Mindful",
-    desc: "Enjoy self-guided autonomy, zero class intimidation, and a calm sanctuary tailored to your schedule.",
+    desc: "Enjoy flexible hours (5:00 AM – 10:00 PM) with a planned path forward, zero class intimidation, and unlimited instructor support in a calm sanctuary.",
   },
 ] as const;
 

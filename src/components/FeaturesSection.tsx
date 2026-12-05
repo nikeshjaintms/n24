@@ -26,15 +26,18 @@ export function FeaturesSection() {
           variants={stagger}
           className="text-center mb-16"
         >
-          <m.p variants={fadeUp} className="eyebrow text-[#00C8D7] mb-4 tracking-[0.3em]">
-            The N24 Standard
-          </m.p>
           <m.h2
             variants={fadeUp}
             className="font-display text-[2rem] sm:text-[2.8rem] md:text-5xl lg:text-6xl text-[#0A0F1E] mb-4"
           >
-            A modern approach to <em className="text-[#00C8D7]">holistic wellness</em>
+            Why N24 Is <em className="text-[#00C8D7]">Different</em>
           </m.h2>
+          <m.p
+            variants={fadeUp}
+            className="text-[1.05rem] sm:text-[1.15rem] text-[#5B6B70] font-light max-w-2xl mx-auto"
+          >
+            Flexible 5 AM &ndash; 10 PM access with structured, coach-guided progression
+          </m.p>
         </m.div>
 
         <m.div
@@ -46,23 +49,23 @@ export function FeaturesSection() {
         >
           {[
             {
-              title: "Digital Reformer System",
-              desc: 'Classes are self-guided using interactive touchscreen displays attached to Premium "Your Reformer" beds. Members can select from a library of over 800 instructor-led programs ranging from 15 to 50 minutes, spanning beginner fundamentals, HIIT hybrids, mat Pilates, and physio-focused clinical routines.To help you get started, we offer personalized 1-on-1 onboarding sessions where we review your current fitness level and goals to curate a program tailored specifically to you.',
+              title: "Planned 1-on-1 Coaching & 1,000+ Workouts",
+              desc: "Every membership includes 1-on-1 onboarding—we set up your account, review your goals and any injuries, and complete a form check before curating a 4-week program from our library of 1,000+ on-demand workouts (15–50 minutes) on Your Reformer beds. Every 4 weeks, we sit down together to review your progress and update your plan—and you can reach out to our team anytime in between whenever you need guidance or adjustments.",
               icon: Laptop,
             },
             {
               title: "Infrared Sauna Recovery",
-              desc: "Features on-site infrared sauna facilities, allowing members to combine core strength workouts with post-session detoxification, muscle recovery, and relaxation.",
+              desc: "Pair your Reformer sessions with private infrared sauna therapy for muscle recovery, stress relief, and relaxation—making it effortless to combine strength and recovery in one visit.",
               icon: Flame,
             },
             {
-              title: "Extended Operating Hours",
-              desc: "Open 7 days a week from 5:00 AM to 10:00 PM, catering to flexible schedules outside traditional group timetable hours.",
+              title: "Extended 5:00 AM – 10:00 PM Hours",
+              desc: "Train on your schedule 7 days a week from 5:00 AM to 10:00 PM. Work through your curated 4-week list at the times that suit you—early morning, midday, or evening—without rigid class lock-ins.",
               icon: Clock,
             },
             {
-              title: "On-Site Support & Staffing",
-              desc: "While sessions can be done independently, staff are available during set morning and afternoon hours (Monday through Saturday) to provide orientations, assist with equipment settings, and offer hands-on form correction.",
+              title: "6-Day Staffing & Unlimited Instructor Support",
+              desc: "Never wait weeks to get help. Enjoy unlimited instructor support whenever you want to reach out, plus on-site staff 6 days a week during staffed hours for hands-on form checks, equipment help, and quick program tweaks anytime you need them.",
               icon: Users,
             },
           ].map((feature) => (

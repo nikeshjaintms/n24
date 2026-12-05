@@ -27,7 +27,7 @@ export default function About() {
         eyebrow="About N24 Pilates Studio"
         title="Freedom in movement,"
         accent="strength for life."
-        subtitle="N24 is Australia's premier self-guided Digital Reformer Pilates and Infrared Sauna studio in Applecross—where cutting-edge technology meets a warm, uncrowded sanctuary."
+        subtitle="N24 is a hybrid Digital Reformer Pilates and Infrared Sauna sanctuary in Applecross—combining 5 AM–10 PM flexibility and 1,000+ programs with included 1-on-1 onboarding, 4-week plan reviews, and a warm, uncrowded space."
       />
 
       {/* ── Story ─────────────────────────────────── */}
@@ -96,14 +96,15 @@ export default function About() {
                 className="space-y-4 text-[1.05rem] leading-[1.8] text-[#5B6B70] font-light mb-10"
               >
                 <p>
-                  We built this studio to give you a space where you can move at your own pace and
-                  choose the workout your body needs. Our extensive Digital Library offers over 800
-                  expert-designed programs in Reformer, Mat Pilates, Yoga, HIIT Hybrid, Stretch +
-                  Strength and much more. You'll find more than 20 different styles, from beginner
-                  fundamentals and expert-level challenges to specialized clinical Pilates and
-                  physiotherapy-focused routines. Every program is carefully created to be safe and
-                  effective and our onsite instructors are here to help you during the staff hours 6
-                  days a week.
+                  We built this studio so you can train on your schedule with real structure behind
+                  you. Every membership includes 1-on-1 onboarding—account setup, goal setting,
+                  injury checks, and a form check—so we can create a curated 4-week list from 1,000+
+                  expert-designed programs across 20+ styles (including Reformer, Mat Pilates, Yoga,
+                  HIIT Hybrid, Stretch + Strength, beginner fundamentals, and
+                  clinical/physio-focused routines). Every 4 weeks, we review your progress together
+                  to update your plan, and you can reach out anytime in between—with unlimited
+                  instructor support and staffed hours 6 days a week whenever you want hands-on
+                  help.
                 </p>
               </m.div>
 
@@ -231,8 +232,8 @@ export default function About() {
 
               <p className="text-white/80 text-lg md:text-xl font-light max-w-2xl mx-auto mb-8 leading-relaxed">
                 Join our Applecross community with an exclusive complimentary pass. Experience our
-                premium self-guided Digital Reformer Pilates or restorative Infrared Sauna sessions
-                and start your transformation on us today.
+                Digital Reformer Pilates—complete with personal guidance and a tailored plan—or
+                restorative Infrared Sauna sessions, and start your transformation on us today.
               </p>
 
               {/* Highlight Offer Badge */}

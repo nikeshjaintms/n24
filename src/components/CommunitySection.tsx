@@ -48,7 +48,8 @@ export function CommunitySection() {
             <p className="text-[1.1rem] leading-relaxed text-[#A0B0B5] font-light max-w-lg mb-12">
               Whether you are a busy professional craving a 6:00 AM workout, a parent needing midday
               stress relief, an athlete seeking core conditioning, or a beginner looking for
-              low-impact rehabilitation—N24 Pilates adapts seamlessly to your lifestyle.
+              low-impact rehabilitation&mdash;with your tailored 4-week plan and flexible studio
+              hours, N24 Pilates adapts seamlessly to your life.
             </p>
 
             <div className="flex flex-wrap gap-4 mb-12">
@@ -63,10 +64,10 @@ export function CommunitySection() {
             </div>
 
             <Link
-              href="/about"
+              href="/about#complimentary-pass"
               className="group inline-flex items-center gap-3 rounded-full bg-[#00C8D7]/10 border border-[#00C8D7]/30 px-10 py-4 text-[0.75rem] font-bold uppercase tracking-[0.2em] text-[#00C8D7] transition-all duration-300 hover:bg-[#00C8D7] hover:text-white"
             >
-              Discover Our Story
+              Claim Your Complimentary Pass
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </div>

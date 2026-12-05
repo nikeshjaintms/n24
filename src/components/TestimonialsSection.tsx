@@ -94,20 +94,23 @@ export function TestimonialsSection({ theme = "default" }: TestimonialsSectionPr
               <br />
               <em className={`${isClaimPass ? "text-[#111]" : "text-[#00C8D7] font-light"}`}>balance &amp; renewal</em>
             </m.h2>
-            <m.div
+            <m.a
+              href="https://www.google.com/maps/search/?api=1&query=N24+Pilates+%26+Wellness+Studio+Applecross"
+              target="_blank"
+              rel="noopener noreferrer"
               variants={fadeUp}
-              className={`inline-flex items-center gap-4 bg-white rounded-full px-8 py-3.5 border backdrop-blur-md ${isClaimPass ? "shadow-[0_8px_30px_rgba(0,0,0,0.04)] border-[#111]/10" : "shadow-soft border-[#00C8D7]/20"}`}
+              className={`inline-flex items-center gap-4 bg-white rounded-full px-8 py-3.5 border backdrop-blur-md transition-transform hover:-translate-y-0.5 ${isClaimPass ? "shadow-[0_8px_30px_rgba(0,0,0,0.04)] border-[#111]/10" : "shadow-soft border-[#00C8D7]/20 hover:border-[#00C8D7]/40"}`}
             >
+              <span className="text-[#0A0F1E] font-display text-xl font-bold">5.0</span>
               <div className="flex text-yellow-400 gap-1.5">
                 {[1, 2, 3, 4, 5].map((s) => (
                   <Star key={s} className="size-5 fill-current" />
                 ))}
               </div>
-              <span className="text-[#0A0F1E] font-display text-xl font-bold">5.0</span>
               <span className="text-[0.65rem] text-[#5B6B70] font-bold uppercase tracking-[0.2em]">
-                Based on Verified Reviews
+                Based on Verified Google Reviews
               </span>
-            </m.div>
+            </m.a>
           </m.div>
 
           <m.div

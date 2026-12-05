@@ -42,7 +42,7 @@ function PricingSlider({
         }
       >
         {plans.map((p, i) => (
-          <PricingCard key={p.name} plan={p} index={i} onSelect={onSelectPlan} />
+          <PricingCard key={`${p.name}-${i}`} plan={p} index={i} onSelect={onSelectPlan} />
         ))}
       </div>
     );
@@ -53,7 +53,7 @@ function PricingSlider({
       <CarouselContent className="-ml-4 md:-ml-6 py-4">
         {plans.map((p, i) => (
           <CarouselItem
-            key={p.name}
+            key={`${p.name}-${i}`}
             className="pl-4 md:pl-6 md:basis-1/2 lg:basis-1/3 flex flex-col"
           >
             <div className="h-full w-full flex flex-col">

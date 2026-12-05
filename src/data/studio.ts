@@ -274,7 +274,7 @@ export const weeklyMemberships = [
 
 export const pilatesSessionPacks = [
   {
-    name: "5 Pack Digital Reformer Pilates",
+    name: "Digital Reformer Pilates",
     price: "$120",
     unit: "",
     saveBadge: "Save 14%",
@@ -291,10 +291,10 @@ export const pilatesSessionPacks = [
       "Valid for 2 full months from purchase date",
       "Access to 800+ on-demand classes across all fitness levels",
     ],
-    buttonText: "Purchase 5 Pack",
+    buttonText: "Purchase",
   },
   {
-    name: "10 Pack Digital Reformer Pilates",
+    name: "Digital Reformer Pilates",
     price: "$210",
     unit: "",
     saveBadge: "Save 25%",
@@ -311,10 +311,10 @@ export const pilatesSessionPacks = [
       "Valid for 3 full months from purchase date",
       "Access to 800+ on-demand classes across all fitness levels",
     ],
-    buttonText: "Purchase 10 Pack",
+    buttonText: "Purchase",
   },
   {
-    name: "20 Pack Digital Reformer Pilates",
+    name: "Digital Reformer Pilates",
     price: "$360",
     unit: "",
     saveBadge: "Save 36%",
@@ -331,7 +331,7 @@ export const pilatesSessionPacks = [
       "Valid for 6 full months from purchase date",
       "Access to 800+ on-demand classes across all fitness levels",
     ],
-    buttonText: "Purchase 20 Pack",
+    buttonText: "Purchase",
   },
 ] as const;
 

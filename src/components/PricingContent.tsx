@@ -137,7 +137,7 @@ export function PricingContent() {
       >
         <PricingSlider plans={weeklyMemberships} onSelectPlan={handleSelectPlan} />
       </Section>
-
+{/* 
       {pilatesSessionPacks?.length > 0 && (
         <Section
           title="Reformer Class Passes"
@@ -145,7 +145,7 @@ export function PricingContent() {
         >
           <PricingSlider plans={pilatesSessionPacks} onSelectPlan={handleSelectPlan} />
         </Section>
-      )}
+      )} */}
 
       <Section
         title="Private Infrared Sauna Suites"

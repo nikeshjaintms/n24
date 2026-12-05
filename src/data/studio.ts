@@ -272,68 +272,68 @@ export const weeklyMemberships = [
   },
 ] as const;
 
-export const pilatesSessionPacks = [
-  {
-    name: "Digital Reformer Pilates",
-    price: "$120",
-    unit: "",
-    saveBadge: "Save 14%",
-    originalPrice: "$28 / session",
-    discountedPrice: "$24.00 / session",
-    iframeUrl:
-      "https://n24pilatesstudio.gymmasteronline.com/portal/signup/details/e628daba40a06bf6b3a7c7afb58a0623",
-    description:
-      "Enjoy 5 self-guided Digital Reformer, Mat, Yoga, or Stretch sessions with total booking freedom:",
-    features: [
-      "Full studio access from 5:00 AM – 10:00 PM daily",
-      "Complimentary 5 Infrared Sauna Sessions included (Black Friday sale for limited time)",
-      "First On-boarding session must be booked during the staff hours",
-      "Valid for 2 full months from purchase date",
-      "Access to 800+ on-demand classes across all fitness levels",
-    ],
-    buttonText: "Purchase",
-  },
-  {
-    name: "Digital Reformer Pilates",
-    price: "$210",
-    unit: "",
-    saveBadge: "Save 25%",
-    originalPrice: "$28 / session",
-    discountedPrice: "$21.00 / session",
-    iframeUrl:
-      "https://n24pilatesstudio.gymmasteronline.com/portal/signup/details/6df24c5d5d9889b30959a0a711ca5b6c",
-    description:
-      "Our most popular session pack—10 self-guided Digital Reformer, Mat, Yoga, or Stretch classes with extended validity:",
-    features: [
-      "Full studio access from 5:00 AM – 10:00 PM daily",
-      "Complimentary 10 Infrared Sauna Sessions included (Black Friday sale for limited time)",
-      "First On-boarding session must be booked during the staff hours",
-      "Valid for 3 full months from purchase date",
-      "Access to 800+ on-demand classes across all fitness levels",
-    ],
-    buttonText: "Purchase",
-  },
-  {
-    name: "Digital Reformer Pilates",
-    price: "$360",
-    unit: "",
-    saveBadge: "Save 36%",
-    originalPrice: "$28 / session",
-    discountedPrice: "$18.00 / session",
-    iframeUrl:
-      "https://n24pilatesstudio.gymmasteronline.com/portal/signup/details/9b6ba170db57a445f1f098333493b8ac",
-    description:
-      "Our best per-session value—20 self-guided Digital Reformer, Mat, Yoga, or Stretch classes for dedicated practitioners:",
-    features: [
-      "Full studio access from 5:00 AM – 10:00 PM daily",
-      "Complimentary 20 Infrared Sauna Sessions included (Black Friday sale for limited time)",
-      "First On-boarding session must be booked during the staff hours",
-      "Valid for 6 full months from purchase date",
-      "Access to 800+ on-demand classes across all fitness levels",
-    ],
-    buttonText: "Purchase",
-  },
-] as const;
+// export const pilatesSessionPacks = [
+//   {
+//     name: "5 Pack Digital Reformer Pilates",
+//     price: "$120",
+//     unit: "",
+//     saveBadge: "Save 14%",
+//     originalPrice: "$28 / session",
+//     discountedPrice: "$24.00 / session",
+//     iframeUrl:
+//       "https://n24pilatesstudio.gymmasteronline.com/portal/signup/details/e628daba40a06bf6b3a7c7afb58a0623",
+//     description:
+//       "Enjoy 5 self-guided Digital Reformer, Mat, Yoga, or Stretch sessions with total booking freedom:",
+//     features: [
+//       "Full studio access from 5:00 AM – 10:00 PM daily",
+//       "Complimentary 5 Infrared Sauna Sessions included (Black Friday sale for limited time)",
+//       "First On-boarding session must be booked during the staff hours",
+//       "Valid for 2 full months from purchase date",
+//       "Access to 800+ on-demand classes across all fitness levels",
+//     ],
+//     buttonText: "Purchase 5 Pack",
+//   },
+//   {
+//     name: "10 Pack Digital Reformer Pilates",
+//     price: "$210",
+//     unit: "",
+//     saveBadge: "Save 25%",
+//     originalPrice: "$28 / session",
+//     discountedPrice: "$21.00 / session",
+//     iframeUrl:
+//       "https://n24pilatesstudio.gymmasteronline.com/portal/signup/details/6df24c5d5d9889b30959a0a711ca5b6c",
+//     description:
+//       "Our most popular session pack—10 self-guided Digital Reformer, Mat, Yoga, or Stretch classes with extended validity:",
+//     features: [
+//       "Full studio access from 5:00 AM – 10:00 PM daily",
+//       "Complimentary 10 Infrared Sauna Sessions included (Black Friday sale for limited time)",
+//       "First On-boarding session must be booked during the staff hours",
+//       "Valid for 3 full months from purchase date",
+//       "Access to 800+ on-demand classes across all fitness levels",
+//     ],
+//     buttonText: "Purchase 10 Pack",
+//   },
+//   {
+//     name: "20 Pack Digital Reformer Pilates",
+//     price: "$360",
+//     unit: "",
+//     saveBadge: "Save 36%",
+//     originalPrice: "$28 / session",
+//     discountedPrice: "$18.00 / session",
+//     iframeUrl:
+//       "https://n24pilatesstudio.gymmasteronline.com/portal/signup/details/9b6ba170db57a445f1f098333493b8ac",
+//     description:
+//       "Our best per-session value—20 self-guided Digital Reformer, Mat, Yoga, or Stretch classes for dedicated practitioners:",
+//     features: [
+//       "Full studio access from 5:00 AM – 10:00 PM daily",
+//       "Complimentary 20 Infrared Sauna Sessions included (Black Friday sale for limited time)",
+//       "First On-boarding session must be booked during the staff hours",
+//       "Valid for 6 full months from purchase date",
+//       "Access to 800+ on-demand classes across all fitness levels",
+//     ],
+//     buttonText: "Purchase 20 Pack",
+//   },
+// ] as const;
 
 export const infraredSaunaPacks = [
   {

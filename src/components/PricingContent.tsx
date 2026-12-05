@@ -23,12 +23,14 @@ import {
 
 /* ── Interactive Pricing Slider matching studio design ── */
 function PricingSlider({
-  plans,
+  plans = [],
   onSelectPlan,
 }: {
-  plans: readonly PricingPlan[];
+  plans?: readonly PricingPlan[];
   onSelectPlan: (plan: PricingPlan) => void;
 }) {
+  if (!plans.length) return null;
+
   // Only show slider if there are more than 3 cards
   if (plans.length <= 3) {
     return (
@@ -136,12 +138,14 @@ export function PricingContent() {
         <PricingSlider plans={weeklyMemberships} onSelectPlan={handleSelectPlan} />
       </Section>
 
-      <Section
-        title="Reformer Class Passes"
-        subtitle="Complete scheduling freedom without weekly recurring commitments."
-      >
-        <PricingSlider plans={pilatesSessionPacks} onSelectPlan={handleSelectPlan} />
-      </Section>
+      {pilatesSessionPacks?.length > 0 && (
+        <Section
+          title="Reformer Class Passes"
+          subtitle="Complete scheduling freedom without weekly recurring commitments."
+        >
+          <PricingSlider plans={pilatesSessionPacks} onSelectPlan={handleSelectPlan} />
+        </Section>
+      )}
 
       <Section
         title="Private Infrared Sauna Suites"

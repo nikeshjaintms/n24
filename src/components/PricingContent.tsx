@@ -7,7 +7,7 @@ import Image from "next/image";
 import {
   specialOffers,
   weeklyMemberships,
-  pilatesSessionPacks,
+  // pilatesSessionPacks,
   infraredSaunaPacks,
   type PricingPlan,
 } from "@/data/studio";

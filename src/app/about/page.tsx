@@ -27,7 +27,7 @@ export default function About() {
         eyebrow="About N24 Pilates Studio"
         title="Freedom in movement,"
         accent="strength for life."
-        subtitle="N24 is a hybrid Digital Reformer Pilates and Infrared Sauna sanctuary in Applecross—combining 5 AM–10 PM flexibility and 1,000+ programs with included 1-on-1 onboarding, 4-week plan reviews, and a warm, uncrowded space."
+        subtitle="N24 is a hybrid Digital Reformer Pilates and Infrared Sauna sanctuary in Applecross. Designed around a warm, uncrowded space, we pair 5:00 AM–10:00 PM studio access and 1,000+ guided programs with complimentary 1-on-1 onboarding and 4-week plan reviews."
       />
 
       {/* ── Story ─────────────────────────────────── */}
@@ -97,11 +97,12 @@ export default function About() {
               >
                 <p>
                   We built this studio so you can train on your schedule with real structure behind
-                  you. Every membership includes 1-on-1 onboarding—account setup, goal setting,
+                  you. Every membership includes personalised 1-on-1 onboarding—account setup, goal setting,
                   injury checks, and a form check—so we can create a curated 4-week list from 1,000+
                   expert-designed programs across 20+ styles (including Reformer, Mat Pilates, Yoga,
-                  HIIT Hybrid, Stretch + Strength, beginner fundamentals, and
-                  clinical/physio-focused routines). Every 4 weeks, we review your progress together
+                  HIIT Hybrid, Stretch + Strength, from beginner fundamentals and expert-level
+                  challenges to specialized clinical Pilates and physiotherapy-focused routines).
+                  Every 4 weeks, we review your progress together
                   to update your plan, and you can reach out anytime in between—with unlimited
                   instructor support and staffed hours 6 days a week whenever you want hands-on
                   help.

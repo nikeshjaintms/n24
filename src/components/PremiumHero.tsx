@@ -119,11 +119,9 @@ export function PremiumHero() {
 
             {/* Paragraph */}
             <p className="animate-in fade-in slide-in-from-bottom-10 duration-1000 fill-mode-both delay-300 text-[1.1rem] sm:text-[1.25rem] leading-relaxed text-white font-light max-w-2xl mb-12 drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
-              Experience Applecross&rsquo;s hybrid Reformer Pilates and private Infrared Sauna
-              studio. Start with a personalized 1-on-1 onboarding session and a custom 4-week
-              workout plan from 1,000+ on-demand programs&mdash;then train on your schedule from
-              5:00 AM to 10:00 PM daily, with anytime access to instructor support alongside
-              scheduled 4-week progress check-ins.
+              Experience hybrid Reformer Pilates and private infrared saunas designed around personal care and everyday flexibility. 
+              Every journey begins with a 1-on-1 onboarding session and a custom 4-week plan from 1,000+ guided reformer classes — From there, move and unwind at your own pace with generous daily opening hours from 5:00 AM to 10:00 
+              PM—supported by instructor guidance whenever you need it and 4-week progress check-ins to keep you progressing.
             </p>
 
             {/* CTA Buttons */}

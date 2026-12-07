@@ -50,7 +50,7 @@ export function FeaturesSection() {
           {[
             {
               title: "Planned 1-on-1 Coaching & 1,000+ Workouts",
-              desc: "Every membership includes 1-on-1 onboarding—we set up your account, review your goals and any injuries, and complete a form check before curating a 4-week program from our library of 1,000+ on-demand workouts (15–50 minutes) on Your Reformer beds. Every 4 weeks, we sit down together to review your progress and update your plan—and you can reach out to our team anytime in between whenever you need guidance or adjustments.",
+              desc: "Every membership includes 1-on-1 onboarding—we set up your account, review your goals and any injuries, and complete a form check before curating a 4-week program from our library of 1,000+ guided workouts (15–50 minutes) on Your Reformer beds. Every 4 weeks, we sit down together to review your progress and update your plan—and you can reach out to our team anytime in between whenever you need any guidance or support.",
               icon: Laptop,
             },
             {

@@ -150,13 +150,12 @@ export function PricingContent() {
       <Section
         title="Private Infrared Sauna Suites"
         subtitle="Deep tissue cellular recovery in private sauna suites."
-        alt
       >
         <PricingSlider plans={infraredSaunaPacks} onSelectPlan={handleSelectPlan} />
       </Section>
 
       {/* Events and Groups Custom Section */}
-      <div className="py-24 bg-white">
+      <div className="py-24 bg-[#F1FAFB]">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="rounded-3xl bg-[#0A0F1E] overflow-hidden shadow-2xl p-8 lg:p-12 text-white">
             <h2 className="font-display text-4xl md:text-5xl mb-12">Events and Groups</h2>
